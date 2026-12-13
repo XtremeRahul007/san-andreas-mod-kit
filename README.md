@@ -68,7 +68,7 @@ Before getting started, make sure the following tools are installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/san-andreas-mod-kit.git
+git clone https://github.com/XtremeRahul007/san-andreas-mod-kit.git
 cd san-andreas-mod-kit
 ```
 
