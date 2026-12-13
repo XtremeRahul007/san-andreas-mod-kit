@@ -1,0 +1,51 @@
+# CMake & build directories
+build/
+build-clangd/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_log
+.ninja_deps
+
+# Generated compile database & synced clangd config
+compile_commands.json
+.clangd
+
+# Compiled C/C++ & Windows binary artifacts
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.asi
+*.idb
+*.ipdb
+*.iobj
+*.tlog
+*.lastbuildstate
+*.recipe
+
+# Visual Studio / MSVC artifacts
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Node / npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.cache
+.env

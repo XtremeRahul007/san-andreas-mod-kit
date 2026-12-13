@@ -1,0 +1,13 @@
+{
+  "name": "my-san-andreas-mod",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GTA San Andreas 32-bit .asi plugin built with DK22Pac plugin-sdk",
+  "scripts": {
+    "configure": "cmake -B build -G \"Visual Studio 18 2026\" -A Win32",
+    "build": "cmake --build build --config Release",
+    "rebuild": "cmake --build build --config Release --clean-first",
+    "clangd": "cmd /c \"\"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\VsDevCmd.bat\" -arch=x86 -host_arch=x64 && cmake -B build-clangd -G Ninja -DCMAKE_BUILD_TYPE=Release\" && node scripts/sync-clangd.mjs",
+    "clean": "node -e \"require('fs').rmSync('build', { recursive: true, force: true }); require('fs').rmSync('build-clangd', { recursive: true, force: true });\""
+  }
+}
