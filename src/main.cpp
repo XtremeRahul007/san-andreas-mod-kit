@@ -17,8 +17,7 @@ class MyMod {
         Events::gameProcessEvent += [] {
             // Runs on game ticks during active gameplay.
             if (KeyPressed(VK_F5)) {
-                CMessages::AddMessageJumpQ("Payel Manna!", 1500, 0, false);
-                CMessages::AddBigMessageQ("Payel Manna!", 1500, 0);
+                CMessages::AddMessageJumpQ("Hello, World!", 1500, 0, false);
             }
         };
     }
