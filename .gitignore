@@ -11,7 +11,6 @@ Makefile
 
 # Generated compile database & synced clangd config
 compile_commands.json
-.clangd
 
 # Compiled C/C++ & Windows binary artifacts
 *.obj

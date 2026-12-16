@@ -1,27 +1,29 @@
-#include "CMessages.h"
-#include "plugin.h"
+#include <CMessages.h>
+#include <Events.h>
+#include <Other.h>
+#include <plugin.h>
+#include <winuser.h>
 
 using namespace plugin;
 
-class MyMod {
+class Main {
    public:
-    MyMod() {
-        // Runs once when the .asi is loaded into memory.
-        // Keep this lightweight: read config files or attach event callbacks.
-
-        Events::initRwEvent += [] {
-            // Runs once RenderWare is ready.
-            // Safe place to load textures (.txd) or graphics resources.
-        };
-
-        Events::gameProcessEvent += [] {
-            // Runs on game ticks during active gameplay.
+    Main() noexcept {
+        Events::gameProcessEvent += [this]() {
             if (KeyPressed(VK_F5)) {
-                CMessages::AddMessageJumpQ("Hello, World!", 1500, 0, false);
+                hello_world();
             }
         };
     }
-};
 
-// Instantiating at file scope triggers MyMod() when the ASI loads.
-static MyMod gMyMod;
+   private:
+    bool isMessageShown = false;
+
+    void hello_world() {
+        if (!isMessageShown) {
+            CMessages::AddBigMessage("Hello World!~n~~w~RESPECT +", 5000,
+                                     eMessageStyle::STYLE_MIDDLE);
+            isMessageShown = true;
+        }
+    }
+} g_main;

@@ -1,0 +1,9 @@
+CompileFlags:
+  CompilationDatabase: build-clangd
+  Compiler: clang-cl
+  Add:
+    - "--target=i686-pc-windows-msvc"
+
+Diagnostics:
+  UnusedIncludes: Strict
+  MissingIncludes: Strict
